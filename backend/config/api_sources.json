@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "name": "openmeteo_casablanca",
+      "type": "open-meteo",
+      "latitude": 33.5731,
+      "longitude": -7.5898,
+      "poll_interval_seconds": 300,
+      "rate_limit_per_min": 6
+    },
+    {
+      "name": "openmeteo_rabat",
+      "type": "open-meteo",
+      "latitude": 34.0209,
+      "longitude": -6.8416,
+      "poll_interval_seconds": 600,
+      "rate_limit_per_min": 4
+    }
+  ]
+}
+
